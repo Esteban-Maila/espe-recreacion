@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Universidad de las Fuerzas Armadas ESPE</title>
+  <link rel="icon" href="https://www.espe.edu.ec/wp-content/uploads/2026/03/cropped-Escudo-32x32.png" sizes="32x32" />
+  <link rel="icon" href="https://www.espe.edu.ec/wp-content/uploads/2026/03/cropped-Escudo-192x192.png" sizes="192x192" />
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+
+  <!-- Barra superior institucional -->
+  <div class="barra-superior">
+    <div class="contenedor barra-contenido">
+      <div class="enlaces-rapidos">
+        <a href="admision.html">ADMISIÓN</a>
+        <a href="biblioteca.html">BIBLIOTECA</a>
+        <a href="miespe.html">MI ESPE</a>
+        <a href="vida-universitaria.html#alumni">ALUMNI</a>
+        <a href="noticias-eventos.html#medios">MEDIOS</a>
+        <a href="admision.html#postula" class="boton-postula">Postula Ahora</a>
+      </div>
+      <div class="idiomas">
+        <a href="index.html" class="activo">ES</a>
+        <span>|</span>
+        <a href="index-en.html">EN</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Encabezado principal con navegación pura en CSS -->
+  <header class="encabezado">
+    <div class="contenedor encabezado-contenido">
+      <a href="index.html" class="logo">
+        <img src="https://www.espe.edu.ec/wp-content/uploads/2026/07/espe.png" alt="Logo ESPE" />
+      </a>
+
+      <nav class="navegacion">
+        <ul class="menu-principal">
+          <li class="menu-item">
+            <a href="universidad.html">La Universidad ▾</a>
+            <ul class="submenu">
+              <li><a href="universidad.html#historia">Historia de la ESPE</a></li>
+              <li><a href="universidad.html#mision">Misión, Visión y Valores</a></li>
+              <li><a href="universidad.html#autoridades">Autoridades y Departamentos</a></li>
+              <li><a href="sedes.html">Sedes y Campus</a></li>
+            </ul>
+          </li>
+          <li class="menu-item">
+            <a href="carreras.html">Oferta Académica ▾</a>
+            <ul class="submenu">
+              <li><a href="carreras.html#grado">Carreras de Grado</a></li>
+              <li><a href="carreras.html#posgrados">Posgrados y Doctorados</a></li>
+              <li><a href="carreras.html#dual">Formación Dual</a></li>
+              <li><a href="carreras.html#continua">Educación Continua e Idiomas</a></li>
+            </ul>
+          </li>
+          <li class="menu-item">
+            <a href="investigacion.html">Investigación e Innovación ▾</a>
+            <ul class="submenu">
+              <li><a href="investigacion.html#centros">Centros de Investigación</a></li>
+              <li><a href="investigacion.html#grupos">Grupos de Investigación</a></li>
+              <li><a href="investigacion.html#proyectos">Proyectos por Departamento</a></li>
+              <li><a href="investigacion.html#revistas">Revistas Científicas</a></li>
+            </ul>
+          </li>
+          <li class="menu-item">
+            <a href="vinculacion.html">Vinculación</a>
+          </li>
+          <li class="menu-item">
+            <a href="vida-universitaria.html">Vida Universitaria ▾</a>
+            <ul class="submenu">
+              <li><a href="vida-universitaria.html#becas">Becas Estudiantiles</a></li>
+              <li><a href="vida-universitaria.html#salud">Salud y Bienestar</a></li>
+              <li><a href="vida-universitaria.html#calendario">Calendario Académico</a></li>
+              <li><a href="vida-universitaria.html#clubes">Clubes y Prácticas</a></li>
+            </ul>
+          </li>
+          <li class="menu-item">
+            <a href="transparencia.html">Transparencia</a>
+          </li>
+          <li class="menu-item">
+            <a href="contactos.html">Contactos</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Banner principal (Hero) -->
+    <section class="hero">
+      <div class="contenedor hero-contenido">
+        <div class="hero-caja">
+          <h2>
+            <span class="subtitulo-negro">MATRIZ</span>
+            <span class="subtitulo-verde">SANGOLQUÍ</span>
+          </h2>
+          <div class="hero-botones">
+            <a href="sedes.html#sangolqui" class="btn-verde">Explorar matriz →</a>
+            <a href="sedes.html#tour360" class="btn-borde">Tour virtual 360º</a>
+          </div>
+          <div class="hero-sedes-links">
+            <span>Otras sedes:</span>
+            <a href="sedes.html#latacunga">Latacunga</a> ·
+            <a href="sedes.html#santo-domingo">Santo Domingo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Título institucional y buscador de carreras -->
+    <section class="seccion-buscador">
+      <div class="contenedor">
+        <h1 class="titulo-principal">
+          <span class="texto-verde">Universidad de las Fuerzas Armadas</span> ESPE
+        </h1>
+        <p class="pregunta-estudio">¿Qué quieres estudiar?</p>
+
+        <form class="formulario-carreras" action="carreras.html" method="get">
+          <select name="nivel" aria-label="Nivel">
+            <option value="">Nivel</option>
+            <option value="grado">Grado</option>
+          </select>
+
+          <select name="tipo" aria-label="Tipo">
+            <option value="">Tipo</option>
+            <option value="ingenieria">Ingeniería</option>
+            <option value="licenciatura">Licenciatura</option>
+            <option value="medicina">Médico/a</option>
+            <option value="tecnologia">Tecnología</option>
+          </select>
+
+          <select name="modalidad" aria-label="Modalidad">
+            <option value="">Modalidad</option>
+            <option value="presencial">Presencial</option>
+            <option value="en-linea">En Línea</option>
+            <option value="dual">Dual</option>
+          </select>
+
+          <select name="campus" aria-label="Campus">
+            <option value="">Campus</option>
+            <option value="sangolqui">Campus Matriz Sangolquí</option>
+            <option value="latacunga">Campus Latacunga</option>
+            <option value="santo-domingo">Campus Santo Domingo</option>
+            <option value="iasa">IASA I</option>
+          </select>
+
+          <button type="submit" class="btn-buscar">Buscar</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Investigación e Innovación -->
+    <section class="seccion-gris">
+      <div class="contenedor">
+        <div class="encabezado-seccion">
+          <h2><span class="texto-verde">Investigación</span> e Innovación</h2>
+          <p>Generamos conocimiento que transforma la sociedad ecuatoriana y la región.</p>
+          <div class="linea-verde"></div>
+        </div>
+
+        <div class="grid-tres">
+          <article class="tarjeta">
+            <img src="https://www.espe.edu.ec/wp-content/uploads/2026/11/ESPE-EdificionInvestigacion.jpg" alt="Portal de investigación" />
+            <div class="tarjeta-cuerpo">
+              <h3>Portal de investigación</h3>
+              <p>Impulsamos la investigación científica y desarrollo tecnológico en áreas estratégicas.</p>
+              <a href="investigacion.html" class="enlace-cursiva">Ver portal de investigación</a>
+            </div>
+          </article>
+
+          <article class="tarjeta">
+            <img src="https://www.espe.edu.ec/wp-content/uploads/2026/04/IMG_6273-scaled-e1776805657675.webp" alt="Grupos de investigación" />
+            <div class="tarjeta-cuerpo">
+              <h3>Grupos de investigación</h3>
+              <p>Grupos de excelencia en sistemas inteligentes, geodinámica interna y externa y más…</p>
+              <a href="investigacion.html#grupos" class="enlace-cursiva">Ver grupos de investigación</a>
+            </div>
+          </article>
+
+          <article class="tarjeta">
+            <img src="https://www.espe.edu.ec/wp-content/uploads/2026/03/DJI_20260224143125_0062_D-scaled.jpg.webp" alt="Proyectos de investigación" />
+            <div class="tarjeta-cuerpo">
+              <h3>Proyectos de investigación</h3>
+              <p>Más de 200 proyectos activos en áreas de tecnología, ciencias de la vida y seguridad.</p>
+              <a href="investigacion.html#proyectos" class="enlace-cursiva">Ver proyectos por departamento</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Oferta Académica -->
+        <div class="bloque-oferta">
+          <h2>Conoce nuestra <span class="texto-verde">Oferta académica</span></h2>
+          <div class="linea-verde centrada"></div>
+
+          <div class="lista-oferta">
+            <a href="carreras.html#grado">Carreras de grado</a>
+            <a href="carreras.html#posgrados">Programas de posgrado</a>
+            <a href="carreras.html#posgrados">Doctorados</a>
+            <a href="carreras.html#dual">Formación dual</a>
+            <a href="carreras.html#continua">Educación continua</a>
+            <a href="carreras.html#idiomas">Portal de idiomas</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galería sencilla de vida universitaria -->
+    <section class="seccion-galeria">
+      <div class="contenedor">
+        <div class="grid-galeria">
+          <img src="https://www.espe.edu.ec/wp-content/uploads/2026/05/Ingenieria-en-Electronica-y-Automatizacion-1.jpg" alt="Laboratorios ESPE" />
+          <img src="https://www.espe.edu.ec/wp-content/uploads/2026/05/BIBLIOTECA-ESPE-scaled.webp" alt="Biblioteca ESPE" />
+          <img src="https://www.espe.edu.ec/wp-content/uploads/2026/04/espe2.jpg" alt="Estudiantes ESPE" />
+          <img src="https://www.espe.edu.ec/wp-content/uploads/2026/08/lab-mec-sid9.jpg" alt="Prácticas de ingeniería ESPE" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Historias de éxito Alumni ESPE -->
+    <section class="seccion-alumni">
+      <div class="contenedor">
+        <h2 class="titulo-blanco">Historias de éxito Alumni ESPE</h2>
+
+        <div class="grid-cuatro">
+          <article class="tarjeta-alumni">
+            <img src="https://www.espe.edu.ec/wp-content/uploads/2026/03/Diego-Mendez-768x785.png" alt="Diego Méndez" />
+            <div class="alumni-texto">
+              <h3>Diego Méndez</h3>
+              <span class="cargo">PhD. en Tecnología con especialización en Ciberseguridad</span>
+              <p>Mi formación en la ESPE fue el motor para alcanzar metas globales en ciberseguridad. Hoy aplico mi doctorado para proteger infraestructuras críticas industriales.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta-alumni">
+            <img src="https://www.espe.edu.ec/wp-content/uploads/2026/03/Jessenia-Lopez-768x768.png" alt="Jessenia López" />
+            <div class="alumni-texto">
+              <h3>Jessenia López</h3>
+              <span class="cargo">Ingeniera Petroquímica</span>
+              <p>Estudiar en una universidad de excelencia como la ESPE me permitió consolidar una base sólida para afrontar retos profesionales con perseverancia y resiliencia.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta-alumni">
+            <img src="https://www.espe.edu.ec/wp-content/uploads/2026/03/Viviana-Cristina-Parraga-Villamar-768x768.png" alt="Viviana Cristina Párraga Villamar" />
+            <div class="alumni-texto">
+              <h3>Viviana Cristina Párraga</h3>
+              <span class="cargo">Magíster en Gestión de Sistemas de Información</span>
+              <p>Mi paso por la ESPE consolidó mi visión sobre el valor estratégico de los datos. Hoy, como docente e investigadora, aplico Machine Learning a problemas reales.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta-alumni">
+            <img src="https://www.espe.edu.ec/wp-content/uploads/2026/03/Alejando-Olmedo.png" alt="Alejandro Olmedo Velarde" />
+            <div class="alumni-texto">
+              <h3>Alejandro Olmedo Velarde</h3>
+              <span class="cargo">Ing. en Biotecnología</span>
+              <p>La ESPE me dio bases sólidas para mi doctorado en la U. de Hawái y posdoctorado en Cornell. Hoy lidero investigaciones clave en biotecnología agrícola.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Noticias -->
+    <section class="seccion-noticias">
+      <div class="contenedor">
+        <div class="cabecera-fila">
+          <h2>Noticias</h2>
+          <a href="noticias-eventos.html" class="ver-mas">Ver todas las noticias +</a>
+        </div>
+
+        <div class="grid-tres">
+          <article class="tarjeta-noticia">
+            <div class="noticia-imagen">
+              <img src="https://www.espe.edu.ec/wp-content/uploads/2026/12/empleabilidad_cerveceria_nacional-1-1024x768.jpg" alt="Empleabilidad ESPE" />
+              <span class="etiqueta">Noticias</span>
+            </div>
+            <div class="noticia-cuerpo">
+              <span class="categoria">NOTICIAS</span>
+              <h3>
+                <a href="noticias-eventos.html#noticia-1">
+                  La ESPE conecta a sus estudiantes con nuevas oportunidades de desarrollo profesional y empleabilidad
+                </a>
+              </h3>
+              <p class="fecha">14 Dic 2026</p>
+            </div>
+          </article>
+
+          <article class="tarjeta-noticia">
+            <div class="noticia-imagen">
+              <img src="https://www.espe.edu.ec/wp-content/uploads/2026/12/cineforo_mirada_diversidad-1-1024x768.jpg" alt="Cultura inclusiva ESPE" />
+              <span class="etiqueta">Noticias</span>
+            </div>
+            <div class="noticia-cuerpo">
+              <span class="categoria">NOTICIAS</span>
+              <h3>
+                <a href="noticias-eventos.html#noticia-2">
+                  La diversidad nos une y el respeto nos fortalece: la ESPE promueve una cultura universitaria inclusiva
+                </a>
+              </h3>
+              <p class="fecha">14 Dic 2026</p>
+            </div>
+          </article>
+
+          <article class="tarjeta-noticia">
+            <div class="noticia-imagen">
+              <img src="https://www.espe.edu.ec/wp-content/uploads/2026/12/espe_investiga_2026-1-1024x683.jpg" alt="Ciencia e innovación ESPE" />
+              <span class="etiqueta">Noticias</span>
+            </div>
+            <div class="noticia-cuerpo">
+              <span class="categoria">NOTICIAS</span>
+              <h3>
+                <a href="noticias-eventos.html#noticia-3">
+                  La ciencia y la innovación se hicieron protagonistas en la ESPE
+                </a>
+              </h3>
+              <p class="fecha">14 Dic 2026</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Eventos -->
+    <section class="seccion-eventos">
+      <div class="contenedor">
+        <div class="cabecera-fila">
+          <div>
+            <h2>Eventos</h2>
+            <p>Revisa todas las actividades que ofrece la ESPE para distintos tipos de público.</p>
+          </div>
+          <a href="noticias-eventos.html#eventos" class="ver-mas">Ver todos los eventos ›</a>
+        </div>
+
+        <div class="filtros-eventos">
+          <input type="text" placeholder="Buscar eventos..." aria-label="Buscar eventos" />
+          <select aria-label="Tipo de evento">
+            <option>Todos los tipos</option>
+            <option>Congreso</option>
+            <option>Convocatoria</option>
+            <option>Feria</option>
+            <option>Seminario</option>
+          </select>
+          <select aria-label="Sede">
+            <option>Todas las sedes</option>
+            <option>Campus Matriz Sangolquí</option>
+            <option>Campus Latacunga</option>
+            <option>Campus Santo Domingo</option>
+          </select>
+        </div>
+
+        <p class="sin-eventos">No hay eventos próximos con los filtros elegidos.</p>
+      </div>
+    </section>
+
+    <!-- Certificaciones y Acreditaciones -->
+    <section class="seccion-certificaciones">
+      <div class="contenedor">
+        <h2><span class="texto-verde">Certificaciones</span> y Acreditaciones</h2>
+        <p>La ESPE garantiza estándares internacionales de calidad en sus procesos académicos y administrativos.</p>
+
+        <div class="logos-certificaciones">
+          <img src="https://www.espe.edu.ec/wp-content/uploads/2026/05/IQNET@2x.png" alt="IQNET" />
+          <img src="https://www.espe.edu.ec/wp-content/uploads/2026/05/ACBSP@2x.png" alt="ACBSP" />
+          <img src="https://www.espe.edu.ec/wp-content/uploads/2026/05/AENOR-organizaciones-educativas@2x.png" alt="AENOR" />
+          <img src="https://www.espe.edu.ec/wp-content/uploads/2026/05/QS-Stars-Home@2x.png" alt="QS Stars" />
+          <img src="https://www.espe.edu.ec/wp-content/uploads/2026/05/The-world-university-rankings-Home@2x.png" alt="THE Rankings" />
+          <img src="https://www.espe.edu.ec/wp-content/uploads/2026/05/Scimago-Intitutions-rankings-Home@2x.png" alt="SCImago" />
+          <img src="https://www.espe.edu.ec/wp-content/uploads/2026/05/Eur-Ace-Home@2x.png" alt="EUR-ACE" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Cifras institucionales -->
+    <section class="seccion-cifras">
+      <div class="contenedor grid-cifras">
+        <div class="cifra">
+          <strong>47</strong>
+          <span>Carreras de grado</span>
+        </div>
+        <div class="cifra">
+          <strong>33K+</strong>
+          <span>Estudiantes activos</span>
+        </div>
+        <div class="cifra">
+          <strong>100+</strong>
+          <span>Años de trayectoria</span>
+        </div>
+        <div class="cifra">
+          <strong>Top 5</strong>
+          <span>Investigación Ecuador</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="pie-pagina">
+    <div class="contenedor pie-columnas">
+      <div class="pie-logo">
+        <a href="index.html">
+          <img src="https://www.espe.edu.ec/wp-content/uploads/2026/01/ESPE-Vertical-Blanco@2x-1.png.webp" alt="Escudo ESPE Blanco" />
+        </a>
+      </div>
+
+      <div class="pie-col">
+        <h4>RECURSOS</h4>
+        <ul>
+          <li><a href="contactos.html#mapa">Mapa del Sitio</a></li>
+          <li><a href="transparencia.html#naf">Núcleo de Apoyo Contable y Fiscal</a></li>
+        </ul>
+      </div>
+
+      <div class="pie-col">
+        <h4>SEDES</h4>
+        <ul>
+          <li><a href="sedes.html#sangolqui">Matriz Sangolquí</a></li>
+          <li><a href="sedes.html#latacunga">Latacunga</a></li>
+          <li><a href="sedes.html#santo-domingo">Santo Domingo</a></li>
+        </ul>
+      </div>
+
+      <div class="pie-col">
+        <h4>OFERTA ACADÉMICA</h4>
+        <ul>
+          <li><a href="carreras.html#grado">Grado</a></li>
+          <li><a href="carreras.html#posgrados">Posgrado</a></li>
+          <li><a href="carreras.html#dual">Formación dual</a></li>
+          <li><a href="carreras.html#continua">Educación continua</a></li>
+        </ul>
+      </div>
+
+      <div class="pie-col">
+        <h4>ENLACES INSTITUCIONALES</h4>
+        <ul>
+          <li><a href="contactos.html#innovativa">ESPE Innovativa</a></li>
+          <li><a href="transparencia.html#privacidad">Protección de datos y Cookies</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="pie-inferior">
+      <div class="contenedor pie-inferior-contenido">
+        <p>Copyright © Universidad de las Fuerzas Armadas ESPE. Todos los derechos reservados 2026</p>
+        <div class="pie-redes">
+          <a href="noticias-eventos.html#medios">Facebook</a>
+          <a href="noticias-eventos.html#medios">Instagram</a>
+          <a href="noticias-eventos.html#medios">X</a>
+          <a href="noticias-eventos.html#medios">YouTube</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
